@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="HTML elements and attribute examples">
+    <meta name="author" content="HTML practice">
+    <title>HTML Tags and Attributes Practice</title>
+    <base href="./">
+    <link rel="icon" href="data:,">
+    <link rel="help" href="#html-reference">
+    <style></style>
+</head>
+<body>
+    <header id="top">
+        <hgroup>
+            <h1>HTML Tags and Attributes</h1>
+            <p>A practice page using HTML only</p>
+        </hgroup>
+        <nav aria-label="Main navigation">
+            <ul>
+                <li><a href="#text-elements" title="Go to text examples">Text</a></li>
+                <li><a href="#lists" title="Go to list examples">Lists</a></li>
+                <li><a href="#table" title="Go to table examples">Table</a></li>
+                <li><a href="#form" title="Go to the form">Form</a></li>
+                <li><a href="#media" title="Go to media examples">Media</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <search>
+            <form action="#html-reference" method="get" role="search">
+                <label for="site-search">Search this page:</label>
+                <input type="search" id="site-search" name="q" placeholder="Search HTML" aria-label="Search HTML examples">
+                <button type="submit">Search</button>
+            </form>
+        </search>
+
+        <article id="text-elements">
+            <header>
+                <h2>Text and section elements</h2>
+                <p>Headings, paragraphs, inline text, and sectioning examples.</p>
+            </header>
+            <section>
+                <h3>Headings</h3>
+                <h4>Heading level four</h4>
+                <h5>Heading level five</h5>
+                <h6>Heading level six</h6>
+                <p id="html-reference" class="example" title="Paragraph example">
+                    This is a <b>bold</b>, <strong>important</strong>, <i>italic</i>,
+                    <em>emphasized</em>, <u>underlined</u>, <mark>highlighted</mark>,
+                    <small>small</small>, and <s>no longer accurate</s> sentence.
+                    It includes H<sub>2</sub>O, 2<sup>3</sup>, <del datetime="2026-01-01">deleted text</del>,
+                    and <ins datetime="2026-01-02">inserted text</ins>.
+                </p>
+                <p>
+                    An <abbr title="HyperText Markup Language">HTML</abbr> example with
+                    <dfn title="A term being defined">a definition</dfn>,
+                    <cite>an article title</cite>, <q cite="https://example.com">a short quotation</q>,
+                    and <time datetime="2026-11-30">November 30, 2026</time>.
+                </p>
+                <p>
+                    Use <code>&lt;p&gt;</code> for a paragraph, <var>variable</var>,
+                    <samp>sample output</samp>, and <kbd>Ctrl</kbd> + <kbd>S</kbd>.
+                    An item code is <data value="101">Product 101</data>;
+                    <bdi dir="auto">عربي English</bdi> keeps its direction isolated;
+                    <bdo dir="rtl">This text is right-to-left</bdo>.
+                    A long word can break<wbr>at this point.
+                </p>
+                <p>First line<br>Second line after a line break.</p>
+                <hr>
+                <blockquote cite="https://example.com">
+                    <p>This is a longer quotation inside a blockquote.</p>
+                </blockquote>
+                <pre><code>&lt;h1 title="Example"&gt;Hello&lt;/h1&gt;</code></pre>
+                <div id="generic-container" data-topic="html" title="Generic container">
+                    This text is inside a generic div.
+                    <span class="inline-example" title="Inline container">This is a span.</span>
+                </div>
+                <ruby>漢 <rp>(</rp><rt>かん</rt><rp>)</rp></ruby>
+            </section>
+            <aside aria-label="HTML tip">
+                <p>Use semantic elements to describe the meaning of your content.</p>
+            </aside>
+            <footer>
+                <address>Written for HTML practice. Contact: <a href="mailto:student@example.com">student@example.com</a></address>
+            </footer>
+        </article>
+
+        <section id="lists">
+            <h2>List elements</h2>
+            <h3>Unordered list</h3>
+            <ul>
+                <li>HTML</li>
+                <li>Attributes</li>
+            </ul>
+            <h3>Ordered list</h3>
+            <ol start="2" type="1">
+                <li>Write markup</li>
+                <li>Check the page</li>
+            </ol>
+            <h3>Description list</h3>
+            <dl>
+                <dt>HTML</dt>
+                <dd>A markup language for structuring web content.</dd>
+            </dl>
+            <menu aria-label="Example actions">
+                <li><button type="button">Example menu button</button></li>
+            </menu>
+            <figure>
+                <img src="data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs=" alt="One pixel image example" width="1" height="1" loading="lazy">
+                <figcaption>An image with alt, width, height, and loading attributes.</figcaption>
+            </figure>
+        </section>
+
+        <section id="table">
+            <h2>Table elements</h2>
+            <table>
+                <caption>Example HTML tags</caption>
+                <colgroup>
+                    <col span="1">
+                    <col span="1">
+                </colgroup>
+                <thead>
+                    <tr>
+                        <th scope="col">Tag</th>
+                        <th scope="col">Purpose</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th scope="row">p</th>
+                        <td>Paragraph</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">a</th>
+                        <td>Link</td>
+                    </tr>
+                </tbody>
+                <tfoot>
+                    <tr>
+                        <th scope="row">Total examples</th>
+                        <td>2</td>
+                    </tr>
+                </tfoot>
+            </table>
+        </section>
+
+        <section id="form">
+            <h2>Form elements and attributes</h2>
+            <form action="#" method="get" autocomplete="on">
+                <fieldset>
+                    <legend>Personal details</legend>
+                    <p>
+                        <label for="name">Name:</label>
+                        <input type="text" id="name" name="name" placeholder="Your name" minlength="2" maxlength="40" required autocomplete="name">
+                    </p>
+                    <p>
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" name="email" placeholder="you@example.com" required autocomplete="email">
+                    </p>
+                    <p>
+                        <label for="age">Age:</label>
+                        <input type="number" id="age" name="age" min="16" max="100" step="1">
+                    </p>
+                    <p>
+                        <label for="city">City:</label>
+                        <input type="text" id="city" name="city" list="cities">
+                        <datalist id="cities">
+                            <option value="Delhi">
+                            <option value="Mumbai">
+                            <option value="Bengaluru">
+                        </datalist>
+                    </p>
+                    <p>
+                        <label for="birth-date">Date of birth:</label>
+                        <input type="date" id="birth-date" name="birth-date">
+                    </p>
+                    <p>
+                        <label for="photo">Profile photo:</label>
+                        <input type="file" id="photo" name="photo" accept="image/*">
+                    </p>
+                    <p>
+                        <label for="favorite-color">Favorite color:</label>
+                        <input type="color" id="favorite-color" name="favorite-color" value="#336699">
+                    </p>
+                    <p>
+                        <label for="skill">HTML skill level:</label>
+                        <input type="range" id="skill" name="skill" min="0" max="10" value="5">
+                    </p>
+                    <p>
+                        <label for="course">Course:</label>
+                        <select id="course" name="course">
+                            <optgroup label="Frontend">
+                                <option value="html" selected>HTML</option>
+                                <option value="css">CSS</option>
+                            </optgroup>
+                            <optgroup label="Programming">
+                                <option value="javascript">JavaScript</option>
+                            </optgroup>
+                        </select>
+                    </p>
+                    <p>
+                        <label for="message">Message:</label>
+                        <textarea id="message" name="message" rows="4" cols="35" placeholder="Write a message" maxlength="300"></textarea>
+                    </p>
+                    <p>
+                        <label><input type="checkbox" name="updates" value="yes" checked> Send me updates</label>
+                    </p>
+                    <p>
+                        Preferred contact:
+                        <label><input type="radio" name="contact" value="email" checked> Email</label>
+                        <label><input type="radio" name="contact" value="phone"> Phone</label>
+                    </p>
+                    <p>
+                        Progress: <progress value="7" max="10">7/10</progress>
+                        Rating: <meter min="0" max="5" value="4">4 out of 5</meter>
+                    </p>
+                    <p>
+                        <label for="quantity">Quantity:</label>
+                        <input type="number" id="quantity" name="quantity" value="1" min="1">
+                        Total: <output for="quantity">1 item</output>
+                    </p>
+                    <input type="hidden" name="form-version" value="1">
+                    <button type="submit" name="submit-button" value="send">Submit form</button>
+                    <button type="reset">Reset form</button>
+                    <button type="button" disabled>Disabled button example</button>
+                </fieldset>
+            </form>
+        </section>
+
+        <section id="media">
+            <h2>Media and embedded content</h2>
+            <picture>
+                <source media="(min-width: 600px)" srcset="sample-large.jpg">
+                <img src="../image/mountainRoad.png" alt="Montain road image" width="320" height="180">
+            </picture>
+            <p>
+                <img src="data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs=" alt="Clickable image map example" width="100" height="100" usemap="#sample-map">
+                <map name="sample-map">
+                    <area shape="rect" coords="0,0,100,100" href="#top" alt="Return to the top">
+                </map>
+            </p>
+            <audio controls>
+                <source src="sample.mp3" type="audio/mpeg">
+                <source src="sample.ogg" type="audio/ogg">
+                Your browser does not support audio.
+            </audio>
+            <video controls width="320" height="180" poster="poster.jpg">
+                <source src="sample.mp4" type="video/mp4">
+                <track src="captions-en.vtt" kind="captions" srclang="en" label="English">
+                Your browser does not support video.
+            </video>
+            <iframe src="about:blank" title="Blank embedded page" width="320" height="120" loading="lazy"></iframe>
+            <object data="sample.pdf" type="application/pdf" width="320" height="180">
+                <param name="view" value="Fit">
+                PDF preview example.
+            </object>
+            <embed src="sample.pdf" type="application/pdf" width="320" height="180">
+            <canvas width="200" height="80">Canvas fallback text (drawing needs JavaScript).</canvas>
+        </section>
+
+        <section id="interactive">
+            <h2>Interactive and reusable elements</h2>
+            <details>
+                <summary>Show more information</summary>
+                <p>This content is shown when the details element is opened.</p>
+            </details>
+            <dialog open aria-labelledby="dialog-title">
+                <h3 id="dialog-title">Dialog example</h3>
+                <p>This dialog is visible because it has the open attribute.</p>
+            </dialog>
+            <template id="example-template">
+                <p>This is template content; browsers do not display it by default.</p>
+            </template>
+            <p><slot name="example-slot">Fallback content for a named slot.</slot></p>
+            <noscript>
+                <p>JavaScript is disabled. This page's HTML examples still work.</p>
+            </noscript>
+            <script type="application/json" id="example-data">{"message":"HTML data block"}</script>
+        </section>
+    </main>
+
+    <footer>
+        <p><a href="#top">Back to top</a></p>
+        <p><small>HTML-only practice page. Deprecated elements are intentionally not included.</small></p>
+    </footer>
+</body>
+</html>
