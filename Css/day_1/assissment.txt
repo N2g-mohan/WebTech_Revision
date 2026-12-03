@@ -1,0 +1,20 @@
+Cascading Style Sheet (CSS).
+
+    Cascading :- means several rule target  same element.
+    Style :- color , font 
+    Sheet :- it means file
+
+    Css3 is a latest revolution of css unlist css1 and css2 which single large specification
+    css3 is split into module such as selector, background, border, font
+
+    Types of css:-
+        Inline css
+        Internal Css
+        External Css
+
+    Selectors : 
+        Simple Selector
+        Attribute selector
+        Pseduo-class Selector
+        Pseduo-element selector
+        Combinator Selector    

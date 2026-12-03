@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Day 1 Css</title>
+    <style>
+
+        span{
+            color: blue;
+        }
+
+        #h3-t{
+            background-color: aquamarine;
+        }
+
+        .image1{
+            height: 70px;
+            width: 100px;
+        }
+
+        .form-style{
+            border: 2px solid black;
+        }
+
+        body{
+            background: url("../../image/mountainRoad.png");
+        }
+    </style>
+</head>
+<body>
+    <h1 style="color: brown; background-color: black;">Hii Boss !</h1>
+
+    <div>
+        <img src="../../image/mountainRoad.png" alt="Mountain" class="image1">
+    </div>
+
+    <span>
+        <h3 id="h3-t">We are learning css today.</h3>
+        <p>Hello !</p>
+    </span>
+
+    <div>
+        <audio controls>
+            <source src="sample.mp3" type="audio/mpeg">   
+        </audio>
+        <br>
+        <br>
+
+        <video controls>
+            <source src="sample.mp4" type="mp4">
+        </video>
+    </div>
+
+    <div class="form-style">
+        <h2 style="text-align: center; text-decoration: underline;">Fill Your details</h2>
+        <form action="submit">
+        <label for="name">Name :</label>
+        <input type="text" name="" id="name">
+        <br><br>
+        <label for="email">Email :</label>
+        <input type="text" name="" id="email">
+        <br><br>
+        <label for="pass">Password :</label>
+        <input type="text" name="" id="pass">
+
+        <br><br>
+        <section id="table">
+            <h2>This is only form info</h2>
+            <table>
+                <caption>Form details</caption>
+                <colgroup>
+                    <col span="1">
+                    <col span="1">
+                </colgroup>
+                <thead>
+                    <tr>
+                        <th scope="col">Name</th>
+                        <th scope="col">Email</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th scope="row">Mohan</th>
+                        <td>mohan@gmail.com</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Ankit</th>
+                        <td>Ankit@gmail.com</td>
+                    </tr>
+                </tbody>
+                <tfoot>
+                    <tr>
+                        <th scope="row">Total examples</th>
+                        <td>2</td>
+                    </tr>
+                </tfoot>
+            </table>
+        </section>
+        <br><br>
+
+        <label for="textarea">Message :</label>
+        <Textarea id="textarea"></Textarea>
+
+        <br><br>
+
+        <submit><button>submit</button></submit>
+
+
+    </form>
+    </div>
+    
+
+
+</body>
+</html>

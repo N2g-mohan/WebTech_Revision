@@ -1,0 +1,71 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #1e1e2f;
+}
+
+.container {
+    width: 90%;
+    margin: auto;
+
+    min-height: 80vh;
+
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+
+    align-content: center;
+    gap: 25px;
+}
+
+h1 {
+    grid-column: 1 / -1;
+
+    text-align: center;
+    color: white;
+
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.box {
+    height: 90px;
+
+    border: none;
+    border-radius: 13px;
+
+    font-size: 20px;
+    font-weight: bold;
+
+    cursor: pointer;
+    color: white;
+}
+
+
+.Purple {
+    background-color: #9b59b6;
+}
+
+.Blue {
+    background-color: #3498db;
+}
+
+.Red {
+    background-color: #e74c3c;
+}
+
+.Green {
+    background-color: #2ecc71;
+}
+
+.Yellow {
+    background-color: #f1c40f;
+    color: black;
+}
+
+.Teal {
+    background-color: #1abc9c;
+}
