@@ -1,0 +1,62 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+   
+}
+body{
+     background-image: url("../../image/mountainRoad.png");
+}
+
+h1 {
+    background-color: aqua;
+    height: 200px;
+}
+
+span {
+    background-color: pink;
+    display: inline-block;
+    height: 100px;
+}
+
+.parent{
+    height: 100vp;
+    width: 100vp;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    background-color: bisque;
+}
+
+.child{
+    height: 100px;
+    width: 100px;
+    border: 1px solid green;
+    text-align: center;
+}
+
+.parent1{
+    height: 100vp;
+    width: 100vp;
+    display: grid;
+    grid-template-rows: 100px, 200px 1fr, 1fr;
+    justify-content: space-evenly;
+    align-items: center;
+
+}
+
+#child1{
+    background-color: aqua;
+}
+#child2{
+    background-color: yellow;
+}
+#child3{
+    background-color: blue;
+}
+#child4{
+    background-color: rebeccapurple;
+}
+#child5{
+    background-color: red;
+}
